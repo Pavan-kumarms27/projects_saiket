@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavan Kumar Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Pavan Kumar</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h2>Welcome to My Portfolio</h2>
+        <p style="text-align:center;">Hi! I am <strong>Pavan Kumar</strong>, a passionate web developer. Check out my projects and feel free to contact me!</p>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects-container">
+            <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>A fully responsive personal portfolio website built using HTML, CSS, and JavaScript. It showcases my skills, projects, and contact information. The website features a clean, modern design, smooth navigation, and interactive elements to provide an engaging experience for visitors.</p>
+        </div>
+            <div class="project">
+                <h3>Todo List App</h3>
+            <p>A dynamic Todo List application that allows users to manage their daily tasks efficiently. Users can add, edit, mark as complete, and delete tasks. Built using JavaScript and local storage, the app ensures tasks are saved even after the browser is closed, making task management easy and persistent.</p>
+            </div>
+            <div class="project">
+                <h3>Weather App</h3>
+            <p>A web-based weather application that provides real-time weather updates for any city worldwide. By integrating a weather API, users can check temperature, humidity, and overall weather conditions. The app features a responsive design and an intuitive interface for a seamless user experience.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+            </div>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+            </div>
+            <div>
+                <label for="message">Message:</label>
+                <textarea id="message" rows="5" required></textarea>
+            </div>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+<script src="portfolio.js"></script>
+
+</body>
+</html>

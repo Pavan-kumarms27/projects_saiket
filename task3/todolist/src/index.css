@@ -1,0 +1,63 @@
+/* todo-input---------------------------------------------------------------------------------------------- */
+.input-sec{
+    height: 50%;
+    width: 50%;
+    margin: auto;
+}
+
+h1{
+    text-transform: uppercase;
+    font-family: Helvetica;
+}
+.input-text{
+    width: 89%;  
+    border-radius: 5px;
+    height: 2em; 
+    background: transparent;
+    border: 2px solid rgb(0, 0, 0);
+}
+input::placeholder {
+  color: rgb(0, 0, 0);       /* change color */
+}
+
+button{
+    border-radius: 50%;
+    background-color: black;
+    color: gold;
+
+}
+
+/* todo-events------------------------------------------------------------------------------------ */
+
+span:hover{
+    color: rgb(255, 255, 255);   
+}
+
+
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 5px;
+    list-style: none;
+    border: 2px solid rgb(0, 0, 0);
+    font-family:Courier;
+    text-transform:uppercase ;
+    color: white;
+    transition: all 2s ease-in;
+}
+
+span{
+    color: black;
+}
+
+.list-item{
+    height: 50%;
+    width: 50%;
+    margin: auto;
+}
+
+body{
+    background-image: linear-gradient(to right,rgb(0, 110, 255),rgb(255, 0, 0));
+}
